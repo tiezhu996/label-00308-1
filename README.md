@@ -108,6 +108,17 @@ label-00308/
 └── README.md
 ```
 
+## 运行测试
+
+```bash
+cd backend
+
+# 使用 SQLite 内存数据库运行测试（无需启动 MySQL）
+python manage.py test selections --settings=thesis_selection.test_settings
+```
+
+> 说明：`thesis_selection.test_settings` 是测试专用配置，使用 SQLite 内存数据库，无需启动 MySQL 服务即可运行测试。
+
 ## 访问地址
 
 | 环境        | 地址                   |
