@@ -45,6 +45,23 @@ python manage.py init_data
 python manage.py runserver 8081
 ```
 
+## 运行测试
+
+项目使用 Django 内置的测试框架。运行测试时会自动使用 SQLite 内存数据库，无需启动 MySQL。
+
+```bash
+cd backend
+
+# 运行所有测试
+python manage.py test
+
+# 只运行选题模块测试
+python manage.py test selections
+
+# 运行测试并显示详细输出
+python manage.py test -v 2
+```
+
 ## 题目
 
 请使用Python Web开发基础教程Django版|微课版这本书的内容，运用该课本知识，使用pycharm制作一个选择论文题目系统的Web网页，要求：最少要有四个界面，包括登录界面，每个老师发布的论文题目介绍界面，选择老师论文题目的界面，老师同意学生选择的界面，要能使用数据库，连接数据库
